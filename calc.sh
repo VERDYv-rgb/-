@@ -1,2 +1,3 @@
-#!/bin/bash
+#!/bin/bash 
 read -p "Enter a: " a
+read -p "Enter b: " b
